@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:19
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-curso123}
+      POSTGRES_DB: loja
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d loja"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

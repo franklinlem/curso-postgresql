@@ -1,0 +1,37 @@
+# Curso Completo de PostgreSQL — Do Zero à Produção
+
+Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** do canal [@franklem_](https://www.youtube.com/@franklem_), com PostgreSQL 19 rodando em Docker.
+
+📺 Playlist do curso: https://www.youtube.com/playlist?list=PLP-6U7UWYcgs
+
+## Episódios
+
+| # | Tema | Vídeo | Código |
+|---|------|-------|--------|
+| 1 | PostgreSQL no Docker e primeiro contato com o psql | em breve | [episodio-01](episodio-01/) |
+| 2 | Modelagem: tipos, constraints e relacionamentos | em breve | em breve |
+| 3 | CRUD completo | em breve | em breve |
+| 4 | JOINs e agregações | em breve | em breve |
+| 5 | CTEs e window functions | em breve | em breve |
+| 6 | Funções de data e texto | em breve | em breve |
+| 7 | Views, PL/pgSQL e triggers | em breve | em breve |
+| 8 | Transações, isolamento e locks | em breve | em breve |
+| 9 | Índices | em breve | em breve |
+| 10 | EXPLAIN ANALYZE | em breve | em breve |
+| 11 | VACUUM e MVCC | em breve | em breve |
+| 12 | JSONB | em breve | em breve |
+| 13 | Busca textual e pg_trgm | em breve | em breve |
+| 14 | pgvector: busca vetorial | em breve | em breve |
+| 15 | Roles, permissões e RLS | em breve | em breve |
+| 16 | Backup e replicação | em breve | em breve |
+| 17 | PostgreSQL com Go (pgx e migrations) | em breve | em breve |
+| 18 | Deploy no Coolify e monitoramento | em breve | em breve |
+
+## Pré-requisitos
+
+- Docker e Docker Compose (veja o [mini-curso de Docker](https://github.com/franklinlem/minicurso-docker))
+- Noções de SQL ajudam, mas o curso parte do zero
+
+## Licença
+
+MIT — veja [LICENSE](LICENSE).
