@@ -8,8 +8,9 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 
 | # | Tema | Vídeo | Código |
 |---|------|-------|--------|
-| 1 | PostgreSQL no Docker e primeiro contato com o psql | em breve | [episodio-01](episodio-01/) |
-| 2 | Modelagem: tipos, constraints e relacionamentos | em breve | em breve |
+| 0 | Introdução ao PostgreSQL 19 | [assistir](https://www.youtube.com/watch?v=vn3mmX97zTo) | — |
+| 1 | PostgreSQL no Docker e primeiro contato com o psql | [assistir](https://www.youtube.com/watch?v=Lhhe2FRuwPg) | [episodio-01](episodio-01/) |
+| 2 | Modelagem: tipos, constraints e relacionamentos | em breve | [episodio-02](episodio-02/) |
 | 3 | CRUD completo | em breve | em breve |
 | 4 | JOINs e agregações | em breve | em breve |
 | 5 | CTEs e window functions | em breve | em breve |
