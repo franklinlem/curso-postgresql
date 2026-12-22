@@ -12,10 +12,10 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 1 | PostgreSQL no Docker e primeiro contato com o psql | [assistir](https://www.youtube.com/watch?v=Lhhe2FRuwPg) | [episodio-01](episodio-01/) |
 | 2 | Modelagem: tipos, constraints e relacionamentos | [assistir](https://www.youtube.com/watch?v=qdd6j2MNsWQ) | [episodio-02](episodio-02/) |
 | 3 | CRUD completo | [assistir](https://www.youtube.com/watch?v=kaowvbHX1EY) | [episodio-03](episodio-03/) |
-| 4 | JOINs e agregações | em breve | [episodio-04](episodio-04/) |
-| 5 | CTEs e window functions | em breve | em breve |
-| 6 | Funções de data e texto | em breve | em breve |
-| 7 | Views, PL/pgSQL e triggers | em breve | em breve |
+| 4 | JOINs e agregações | [assistir](https://www.youtube.com/watch?v=SWvTRE5u984) | [episodio-04](episodio-04/) |
+| 5 | CTEs e window functions | [assistir](https://www.youtube.com/watch?v=c_i8VwbdoRk) | [episodio-05](episodio-05/) |
+| 6 | Funções de data, texto e agregações avançadas | [assistir](https://www.youtube.com/watch?v=AucNtEn1Hhk) | [episodio-06](episodio-06/) |
+| 7 | Views, PL/pgSQL e triggers | em breve | [episodio-07](episodio-07/) |
 | 8 | Transações, isolamento e locks | em breve | em breve |
 | 9 | Índices | em breve | em breve |
 | 10 | EXPLAIN ANALYZE | em breve | em breve |
