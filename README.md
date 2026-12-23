@@ -15,9 +15,9 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 4 | JOINs e agregações | [assistir](https://www.youtube.com/watch?v=SWvTRE5u984) | [episodio-04](episodio-04/) |
 | 5 | CTEs e window functions | [assistir](https://www.youtube.com/watch?v=c_i8VwbdoRk) | [episodio-05](episodio-05/) |
 | 6 | Funções de data, texto e agregações avançadas | [assistir](https://www.youtube.com/watch?v=AucNtEn1Hhk) | [episodio-06](episodio-06/) |
-| 7 | Views, PL/pgSQL e triggers | em breve | [episodio-07](episodio-07/) |
+| 7 | Views, PL/pgSQL e triggers | [assistir](https://www.youtube.com/watch?v=k0F0LIcWAfM) | [episodio-07](episodio-07/) |
 | 8 | Transações, isolamento e locks | em breve | [episodio-08](episodio-08/) |
-| 9 | Índices | em breve | em breve |
+| 9 | Índices: B-tree e além | em breve | [episodio-09](episodio-09/) |
 | 10 | EXPLAIN ANALYZE | em breve | em breve |
 | 11 | VACUUM e MVCC | em breve | em breve |
 | 12 | JSONB | em breve | em breve |
