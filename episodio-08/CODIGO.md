@@ -129,6 +129,9 @@ COMMIT;
 
 -- Terminal B agora enxerga o novo estoque:
 SELECT id, estoque FROM produtos WHERE id = 3;  -- 4
+
+-- desfaz a baixa para manter o estado da loja:
+UPDATE produtos SET estoque = estoque + 1 WHERE id = 3;  -- volta a 5
 ```
 
 ## Cena 6 — SKIP LOCKED: fila de pedidos sem briga
