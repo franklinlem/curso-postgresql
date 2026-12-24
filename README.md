@@ -19,8 +19,8 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 8 | Transações, isolamento e locks | [assistir](https://www.youtube.com/watch?v=7J4Y9nUYPzk) | [episodio-08](episodio-08/) |
 | 9 | Índices: B-tree e além | [assistir](https://www.youtube.com/watch?v=zg91e4E8tM0) | [episodio-09](episodio-09/) |
 | 10 | EXPLAIN ANALYZE | [assistir](https://www.youtube.com/watch?v=kRqhsQzitUo) | [episodio-10](episodio-10/) |
-| 11 | VACUUM, autovacuum e manutenção | em breve | [episodio-11](episodio-11/) |
-| 12 | JSONB | em breve | em breve |
+| 11 | VACUUM, autovacuum e manutenção | [assistir](https://www.youtube.com/watch?v=DkFv8-_6ImY) | [episodio-11](episodio-11/) |
+| 12 | JSONB | em breve | [episodio-12](episodio-12/) |
 | 13 | Busca textual e pg_trgm | em breve | em breve |
 | 14 | pgvector: busca vetorial | em breve | em breve |
 | 15 | Roles, permissões e RLS | em breve | em breve |
