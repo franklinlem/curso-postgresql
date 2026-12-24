@@ -17,9 +17,9 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 6 | Funções de data, texto e agregações avançadas | [assistir](https://www.youtube.com/watch?v=AucNtEn1Hhk) | [episodio-06](episodio-06/) |
 | 7 | Views, PL/pgSQL e triggers | [assistir](https://www.youtube.com/watch?v=k0F0LIcWAfM) | [episodio-07](episodio-07/) |
 | 8 | Transações, isolamento e locks | [assistir](https://www.youtube.com/watch?v=7J4Y9nUYPzk) | [episodio-08](episodio-08/) |
-| 9 | Índices: B-tree e além | em breve | [episodio-09](episodio-09/) |
-| 10 | EXPLAIN ANALYZE | em breve | [episodio-10](episodio-10/) |
-| 11 | VACUUM e MVCC | em breve | em breve |
+| 9 | Índices: B-tree e além | [assistir](https://www.youtube.com/watch?v=zg91e4E8tM0) | [episodio-09](episodio-09/) |
+| 10 | EXPLAIN ANALYZE | [assistir](https://www.youtube.com/watch?v=kRqhsQzitUo) | [episodio-10](episodio-10/) |
+| 11 | VACUUM, autovacuum e manutenção | em breve | [episodio-11](episodio-11/) |
 | 12 | JSONB | em breve | em breve |
 | 13 | Busca textual e pg_trgm | em breve | em breve |
 | 14 | pgvector: busca vetorial | em breve | em breve |
