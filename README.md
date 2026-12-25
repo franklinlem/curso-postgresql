@@ -22,7 +22,7 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 11 | VACUUM, autovacuum e manutenção | [assistir](https://www.youtube.com/watch?v=DkFv8-_6ImY) | [episodio-11](episodio-11/) |
 | 12 | JSONB | [assistir](https://www.youtube.com/watch?v=lHZuxglsjLU) | [episodio-12](episodio-12/) |
 | 13 | Busca textual e pg_trgm | em breve | [episodio-13](episodio-13/) |
-| 14 | pgvector: busca vetorial | em breve | em breve |
+| 14 | pgvector: busca vetorial | em breve | [episodio-14](episodio-14/) |
 | 15 | Roles, permissões e RLS | em breve | em breve |
 | 16 | Backup e replicação | em breve | em breve |
 | 17 | PostgreSQL com Go (pgx e migrations) | em breve | em breve |
