@@ -25,8 +25,8 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 14 | pgvector: busca vetorial | [assistir](https://youtu.be/3-TTBcCu7qc) | [episodio-14](episodio-14/) |
 | 15 | Roles, permissões e RLS | [assistir](https://youtu.be/gwnhcDP2iwk) | [episodio-15](episodio-15/) |
 | 16 | Backup, restore e replicação | [assistir](https://youtu.be/5488-A6q4Ps) | [episodio-16](episodio-16/) |
-| 17 | PostgreSQL com Go (pgx e migrations) | em breve | [episodio-17](episodio-17/) |
-| 18 | Deploy no Coolify e monitoramento | em breve | em breve |
+| 17 | PostgreSQL com Go (pgx e migrations) | [assistir](https://youtu.be/3uTqSnrdfR8) | [episodio-17](episodio-17/) |
+| 18 | Deploy no Coolify e monitoramento | em breve | [episodio-18](episodio-18/) |
 
 ## Pré-requisitos
 

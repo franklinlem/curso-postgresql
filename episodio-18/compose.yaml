@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:19
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: loja
+      POSTGRES_USER: loja_app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina a senha}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U loja_app -d loja"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # sem "ports": o banco nao fica exposto para fora
+    # monitoramento (cena 7): descomente para ligar
+    # command: >
+    #   postgres
+    #   -c shared_preload_libraries=pg_stat_statements
+    #   -c log_min_duration_statement=500
+
+  api:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://loja_app:${POSTGRES_PASSWORD}@db:5432/loja?sslmode=disable
+      PORT: "8080"
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
