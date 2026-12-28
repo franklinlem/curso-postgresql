@@ -2,6 +2,8 @@
 
 Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** do canal [@franklem_](https://www.youtube.com/@franklem_), com PostgreSQL 19 rodando em Docker.
 
+✅ **Curso completo: 18 episódios publicados** (introdução + episódios 1–18).
+
 📺 Playlist do curso: https://www.youtube.com/playlist?list=PLP-6U7UWYcgs
 
 ## Episódios
@@ -26,7 +28,7 @@ Código e comandos testados dos episódios do **Curso Completo de PostgreSQL** d
 | 15 | Roles, permissões e RLS | [assistir](https://youtu.be/gwnhcDP2iwk) | [episodio-15](episodio-15/) |
 | 16 | Backup, restore e replicação | [assistir](https://youtu.be/5488-A6q4Ps) | [episodio-16](episodio-16/) |
 | 17 | PostgreSQL com Go (pgx e migrations) | [assistir](https://youtu.be/3uTqSnrdfR8) | [episodio-17](episodio-17/) |
-| 18 | Deploy no Coolify e monitoramento | em breve | [episodio-18](episodio-18/) |
+| 18 | Deploy no Coolify e monitoramento | [assistir](https://youtu.be/-DPajbZS7tA) | [episodio-18](episodio-18/) |
 
 ## Pré-requisitos
 
